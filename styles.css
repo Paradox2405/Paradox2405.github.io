@@ -167,6 +167,9 @@ kbd {
 .section-head { margin-bottom: 36px; }
 .kicker { font: 500 0.82rem var(--font-mono); color: var(--accent-2); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 14px; }
 .lead { color: var(--muted); margin-top: 14px; max-width: 620px; font-size: 1.05rem; }
+.lead-link { margin-top: 8px; font-size: 0.95rem; }
+.lead-link a { color: var(--text); text-decoration: none; border-bottom: 1px solid var(--accent); }
+.lead-link a:hover { color: var(--accent-2); }
 
 /* toolbar */
 .toolbar { display: flex; flex-direction: column; gap: 14px; align-items: stretch; margin-bottom: 10px; }

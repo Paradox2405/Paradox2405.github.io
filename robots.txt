@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://paradox2405.github.io/koko-merchants/sitemap.xml
